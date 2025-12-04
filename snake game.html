@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+   .game-board {
+    width: 400px;
+    height: 400px;
+    border: 1px solid black;
+    display: grid;
+    grid-template-columns: repeat(20, 1fr);
+    grid-template-rows: repeat(20, 1fr);
+  }
+  
+  .snake {
+    grid-column: 1;
+    grid-row: 1;
+    background-color: green;
+    width: 20px;
+    height: 20px;
+    animation: move-snake 1s infinite;
+  }
+  
+  .food {
+    grid-column: 10;
+    grid-row: 10;
+    background-color: red;
+    width: 20px;
+    height: 20px;
+  }
+  
+  @keyframes move-snake {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(100%);
+    }
+  }
+</style>
+</head>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body{background-image: url(https://img.freepik.com/free-vector/hand-drawn-colorful-travel-background_23-2149033528.jpg?semt=ais_hybrid);
+        background-position: center; background-attachment: fixed; font-weight: bolder; background-size: cover; background-repeat: no-repeat; text-align: center;color: black; padding:50 px;margin-top: 100 px;margin-bottom: 100px;margin-left: 100 px;margin-right: 100 px;}
+        h1{text-align: center;color:black;text-decoration: underline;}
+        input:required {
+      border: 1px solid red;
+    }
+    input:required:invalid {
+      background-color: white;
+    }
+    </style>
+</head>
+<body>
+    <h1>Fill The Details:</h1>
+    <form action="vehicle sub.html">
+        <label>Name:</label>
+        <input type="text" required><br><br>
+        <label>Choose Vehicle:</label>
+        <input type="radio" name="veh">
+        <label>Car</label>
+        <input type="radio" name="veh">
+        <label>Van</label>
+        <input type="radio" name="veh">
+        <label>Mini Bus</label><br><br>
+        <label>Driver:</label>
+        <input type="radio" name="gender">
+        <label>male</label>
+        <input type="radio" name="gender">
+        <label>female</label><br><br>
+        <label>Places:</label>
+        <select>
+          <option>OOTY</option>
+          <option>KERALA</option>
+          <option>KANYAKUMARI</option>
+          <option>NILGIRIS</option>
+          <option>BANGALORE</option>
+        </select><br><br>
+        <label>No of Person:</label>
+        <input type="number" min="2" max="8" required><br><br>
+        <label>Date(From):</label>
+        <input type="datetime-local" required><br><br>
+        <label>Date(To):</label>
+        <input type="datetime-local" required><br><br>
+        <label>Places to Visit:</label>
+        <input type="radio" >
+        <label>Beach</label>
+        <input type="radio" >
+        <label>Theme Park</label>
+        <input type="radio" >
+        <label>Zoo</label>
+        <input type="radio" >
+        <label>Temple</label>
+        <input type="radio" >
+        <label>Palace</label><br><br>
+        <button type="submit">Submit</button>
+    </form>
+</body>

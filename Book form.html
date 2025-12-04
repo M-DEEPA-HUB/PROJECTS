@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{background-image: url(https://img.freepik.com/free-vector/hand-drawn-colorful-travel-background_23-2149033528.jpg?semt=ais_hybrid); font-family: Arial, sans-serif;
+        background-position: center; background-attachment: fixed; font-weight: bolder; background-size: cover; background-repeat: no-repeat; text-align: center;color: black; margin-top: 100 px;margin-bottom: 100px;margin-left: 100 px;margin-right: 100 px; padding:30px;}
+        h1{text-align: center;color:black;text-decoration: underline;}
+        input:required {
+      border: 1px solid red;
+    }
+    input:required:invalid {
+      background-color: white;
+    }
+    </style>
+</head>
+<body>
+    <h1>Fill the details</h1>
+    <form action="book sub.html">
+      <center>
+        
+        <label>Name:</label>
+        <input type="text" required><br><br>
+        <label>Address:</label>
+        <input type="text" required><br><br>
+        <label>Aadhar Number:</label>
+        <input type="number" required><br><br>
+        <label>No of Persons:</label>
+        <input type="number" min="2" max="8"><br><br>
+        <label>Place:</label>
+        <select>
+          <option>OOTY</option>
+          <option>KERALA</option>
+          <option>KANYAKUMARI</option>
+          <option>NILGIRIS</option>
+          <option>BANGALORE</option>
+        </select><br><br>
+        <label>Date From:</label>
+        <input type="date" required><br><br>
+        <label>Date to:</label>
+        <input type="date" required><br><br>
+        <label>Room Type:</label>
+        <select required>
+            <option>Ac</option>
+            <option>Non Ac</option>
+        </select><br> <br><br>
+        <button type="submit">Submit</button>
+        
+        </center>
+
+    </form>
+    
+    </body>

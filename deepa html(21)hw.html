@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping</title>
+    <style>
+       
+        body {
+            font-family: Arial, sans-serif;
+            background-color: rgb(31, 215, 221);
+            margin: 0;
+            padding: 0;
+        }
+        h3{text-align: center;}
+       
+        nav {
+            background-color: brown;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style-type:circle;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            padding: 8px 15px;
+            transition: background-color 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #575757;
+            border-radius: 5px;
+        }
+
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: rgb(150, 143, 240);
+            box-shadow: 0 0 10px rgba(221, 219, 87, 0.856); margin-top:100px;
+        }
+
+        table, th, td {
+            border: 1px solid #c5f122;
+        }
+
+        th {
+            background-color: palevioletred;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+
+        td {
+            padding: 12px;
+            text-align: left;
+        }
+
+        tr:nth-child(even) {
+            background-color: #edf035;
+        }
+
+       
+        tr:hover {
+            background-color: #ee3cd6;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        
+        footer {
+            text-align: center;
+            background-color: #333;
+            color: white;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+   
+    <div class="container">
+        <h1>Electronics World</h1>
+        <p><h3>Products</p></h3>
+
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Product Name</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                    <th>Availability</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Airpods</td>
+                    <td>Electronics</td>
+                    <td>₹1500</td>
+                    <td>Available</td>
+                </tr>
+                <tr>
+                    <td>Android Phone</td>
+                    <td>Electronics</td>
+                    <td>₹25000</td>
+                    <td>Available</td>
+                </tr>
+                <tr>
+                    <td>Charger</td>
+                    <td>Electronics</td>
+                    <td>₹600</td>
+                    <td>Available</td>
+                </tr>
+                <tr>
+                    <td>Phone Back Case</td>
+                    <td>Electronics</td>
+                    <td>₹150</td>
+                    <td>Available</td>
+                </tr>
+                <tr>
+                    <td>Headset</td>
+                    <td>Electronics</td>
+                    <td>₹150</td>
+                    <td>Available</td>
+                </tr>
+                <tr>
+                    <td>Speaker(Boat)</td>
+                    <td>Electronics</td>
+                    <td>₹800</td>
+                    <td>Available</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+ 
+    <footer>
+        <p>&copy; Thank you for visiting.....!!!</p>
+    </footer>
+
+</body>
+</html>
